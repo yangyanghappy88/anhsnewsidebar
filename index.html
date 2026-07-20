@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>ANHS OS</title>
+
+    <meta
+        name="description"
+        content="Advanced Nurturing High School Operating System">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+    <script
+        defer
+        src="config.js"></script>
+
+    <script
+        defer
+        src="app.js"></script>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="dashboard">
+
+<!-- side -->
+
+<aside class="sidebar">
+
+    <h2>ANHS</h2>
+
+    <p class="mt-10">
+
+        Advanced<br>
+        Nurturing<br>
+        High School
+
+    </p>
+
+    <div class="divider"></div>
+
+    <nav
+        class="nav"
+        id="navigation">
+
+        <!-- js -->
+
+    </nav>
+
+    <div class="divider"></div>
+
+    <div class="points">
+
+        <div class="point">
+
+            <span class="point-name">
+
+                Status
+
+            </span>
+
+            <span
+                class="point-value txt-green"
+                data-status="academy">
+
+            </span>
+
+        </div>
+
+        <div class="point">
+
+            <span class="point-name">
+
+                Network
+
+            </span>
+
+            <span
+                class="point-value txt-gold"
+                data-status="network">
+
+            </span>
+
+        </div>
+
+        <div class="point">
+
+            <span class="point-name">
+
+                Version
+
+            </span>
+
+            <span
+                class="point-value"
+                data-version>
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="mt-30">
+
+        <a
+            id="joinBtn"
+            class="btn full"
+            target="_blank"
+            rel="noopener">
+
+            Join Academy
+
+        </a>
+
+    </div>
+
+</aside>
+
+<!-- content -->
+
+<main class="content">
+
+<!-- hero -->
+
+<header
+    id="home"
+    class="card hero fade">
+
+    <div class="hero-left">
+
+        <span class="badge">
+
+            ONLINE
+
+        </span>
+
+        <p class="hero-sub">
+
+            ADVANCED NURTURING HIGH SCHOOL
+
+        </p>
+
+        <h1 class="hero-title mt-20">
+
+            <span>ANHS</span>
+
+            Operating System
+
+        </h1>
+
+        <p class="hero-text">
+
+            Success is earned through strategy,
+            discipline and continuous improvement.
+
+            Every rated game, event and contribution
+            strengthens your standing within the academy.
+
+        </p>
+
+        <div class="flex gap-20 wrap mt-30">
+
+            <a
+                id="registryBtn"
+                class="btn"
+                target="_blank"
+                rel="noopener">
+
+                Open Registry
+
+            </a>
+
+            <button
+                class="btn btn-outline copyInviteBtn">
+
+                Copy Enrollment Link
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img
+            id="heroCharacter"
+            class="hero-img"
+            src="assets/ayanokoji.webp"
+            alt="Kiyotaka Ayanokoji">
+
+    </div>
+
+</header>
+
+<!-- stats -->
+
+<section class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Academy Status
+
+            </h2>
+
+            <p class="section-sub">
+
+                Live System Overview
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            ONLINE
+
+        </span>
+
+    </div>
+
+    <div
+        id="stats"
+        class="stats">
+
+        <!-- js -->
+
+    </div>
+
+</section>
+<!-- systems -->
+
+<section
+    id="systems"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Academy Systems
+
+            </h2>
+
+            <p class="section-sub">
+
+                Core Infrastructure Modules
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            ONLINE
+
+        </span>
+
+    </div>
+
+    <div
+        id="systemsGrid"
+        class="info-grid">
+
+        <!-- js -->
+
+    </div>
+
+</section>
+
+<!-- registry -->
+
+<section
+    id="registry"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                School Registry
+
+            </h2>
+
+            <p class="section-sub">
+
+                Official Enrollment Database
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            DATABASE ONLINE
+
+        </span>
+
+    </div>
+
+    <div
+        id="registryCards"
+        class="registry">
+
+        <!-- js -->
+
+    </div>
+
+    <div class="frame frame-lg mt-30">
+
+        <iframe
+            id="registryFrame"
+            loading="lazy"
+            title="Student Registry">
+
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- birthdays -->
+
+<section
+    id="birthday"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Birthday Registry
+
+            </h2>
+
+            <p class="section-sub">
+
+                Academy Student Database
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            LIVE
+
+        </span>
+
+    </div>
+
+    <div class="frame frame-lg">
+
+        <iframe
+            id="birthdayFrame"
+            loading="lazy"
+            title="Birthday Registry">
+
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- command -->
+
+<section
+    id="command"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Academy Command
+
+            </h2>
+
+            <p class="section-sub">
+
+                Authorized System Modules
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            ACTIVE
+
+        </span>
+
+    </div>
+
+    <div
+        id="commandGrid"
+        class="grid-3">
+
+        <!-- js -->
+
+    </div>
+
+</section>
+
+<!-- oaa -->
+
+<section
+    id="oaa"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                OAA Framework
+
+            </h2>
+
+            <p class="section-sub">
+
+                Official Academic Ability Assessment
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            TRACKING
+
+        </span>
+
+    </div>
+
+    <div
+        id="oaaContainer"
+        class="oaa">
+
+        <!-- js -->
+
+    </div>
+
+</section>
+
+<!-- rules -->
+
+<section
+    id="rules"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Academy Directives
+
+            </h2>
+
+            <p class="section-sub">
+
+                Authorized Student Protocol
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            VERIFIED
+
+        </span>
+
+    </div>
+
+    <div
+        id="rulesGrid"
+        class="grid-3">
+
+        <!-- js -->
+
+    </div>
+
+</section>
+
+<!-- discipline -->
+
+<section
+    id="discipline"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Disciplinary Protocol
+
+            </h2>
+
+            <p class="section-sub">
+
+                DP Enforcement System
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            ACTIVE
+
+        </span>
+
+    </div>
+
+    <div
+        id="disciplineGrid"
+        class="grid-3">
+
+        <!-- js -->
+
+    </div>
+
+</section>
+
+<!-- invite -->
+
+<section
+    id="invite"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Academy Enrollment
+
+            </h2>
+
+            <p class="section-sub">
+
+                Invite New Students
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            OPEN
+
+        </span>
+
+    </div>
+
+    <div class="reg-card text-center">
+
+        <h3 class="reg-title">
+
+            Join the ANHS Protocol
+
+        </h3>
+
+        <p class="reg-body">
+
+            Invite fellow students to become
+            members of the academy.
+
+        </p>
+
+        <button
+            class="btn mt-20 copyInviteBtn">
+
+            Copy Enrollment Link
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- boot log -->
+
+<section
+    id="boot"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                System Log
+
+            </h2>
+
+            <p class="section-sub">
+
+                Academy Boot Sequence
+
+            </p>
+
+        </div>
+
+        <span class="badge">
+
+            LIVE
+
+        </span>
+
+    </div>
+
+    <div
+        id="bootLog"
+        class="log">
+
+        <!-- js -->
+
+    </div>
+
+</section>
+
+<!-- academy status -->
+
+<section
+    id="status"
+    class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+
+                Academy Status
+
+            </h2>
+
+            <p class="section-sub">
+
+                Current System Information
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="status-grid">
+
+        <div class="status">
+
+            <p>
+
+                Class
+
+            </p>
+
+            <h2>
+
+                <span data-class></span>
+
+            </h2>
+
+        </div>
+
+        <div class="status">
+
+            <p>
+
+                Build
+
+            </p>
+
+            <h2>
+
+                <span data-version></span>
+
+            </h2>
+
+        </div>
+
+        <div class="status">
+
+            <p>
+
+                Academy
+
+            </p>
+
+            <h2
+                class="txt-green"
+                data-status="academy">
+
+            </h2>
+
+        </div>
+
+        <div class="status">
+
+            <p>
+
+                Network
+
+            </p>
+
+            <h2
+                class="txt-green"
+                data-status="network">
+
+            </h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- quote -->
+
+<section class="card fade">
+
+    <div class="text-center">
+
+        <h2>
+
+            ANHS Operating System
+
+        </h2>
+
+        <p class="mt-20">
+
+            Success is earned through strategy,
+            discipline, observation and
+            continuous improvement.
+
+            Every event, rated game and
+            contribution strengthens your
+            standing within the academy.
+
+        </p>
+
+        <div class="divider"></div>
+
+        <span class="txt-gold">
+
+            Build
+            <span data-version></span>
+            •
+            <span data-year></span>
+
+        </span>
+
+    </div>
+
+</section>
+
+<!-- rules -->
+
+<section id="rules" class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>academy directives</h2>
+
+            <p class="section-sub">
+                authorized student protocol
+            </p>
+
+        </div>
+
+        <span class="badge">
+            verified
+        </span>
+
+    </div>
+
+
+    <div class="grid-3">
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Respect every academy member.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Fair play is mandatory.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                English is the primary language.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Compete with honor.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Help strengthen the academy.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Friendly competition is welcome.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Avoid unnecessary hostility and accusations.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Consult administrators before official announcements.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Warnings are progressive before stronger action.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Rules may evolve with academy feedback.
+            </p>
+
+        </article>
+
+
+        <article class="reg-card">
+
+            <p class="reg-body">
+                Maintain a safe and welcoming environment.
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- discipline -->
+
+<section class="card fade">
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>disciplinary protocol</h2>
+
+            <p class="section-sub">
+                dp enforcement system
+            </p>
+
+        </div>
+
+
+        <span class="badge">
+            active
+        </span>
+
+    </div>
+
+
+
+    <div class="grid-3">
+
+
+        <article class="reg-card">
+
+            <h3 class="reg-title">
+                1st offence
+            </h3>
+
+
+            <span class="pill warn">
+                warning
+            </span>
+
+
+            <p class="reg-body">
+
+                Reminder issued by academy staff.
+
+            </p>
+
+        </article>
+
+
+
+        <article class="reg-card">
+
+            <h3 class="reg-title">
+                2nd offence
+            </h3>
+
+
+            <span class="pill">
+
+                mute
+
+            </span>
+
+
+            <p class="reg-body">
+
+                Temporary communication restriction.
+
+            </p>
+
+        </article>
+
+
+
+        <article class="reg-card">
+
+            <h3 class="reg-title">
+                3rd offence
+            </h3>
+
+
+            <span class="pill off">
+
+                ban
+
+            </span>
+
+
+            <p class="reg-body">
+
+                Removal from academy services.
+
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- enrollment -->
+
+<section class="card fade">
+
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+                ACA ENROLL
+            </h2>
+
+
+            <p class="section-sub">
+                INVITE STU
+            </p>
+
+
+        </div>
+
+
+        <span class="badge">
+            OPEN
+        </span>
+
+
+    </div>
+
+
+
+    <div class="reg-card text-center">
+
+
+        <h3 class="reg-title">
+            JOIN THE ANHS
+        </h3>
+
+
+        <p class="reg-body">
+
+            Invite fellow students to become
+            members of the academy.
+
+        </p>
+
+
+
+        <button
+        id="copyInviteBtn"
+        class="btn mt-20">
+
+            COPY
+
+        </button>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- boot log -->
+
+<section class="card fade">
+
+
+    <div class="section-title">
+
+        <div>
+
+            <h2>
+                SYSTEM LOG
+            </h2>
+
+
+            <p class="section-sub">
+                ANHS LOG
+            </p>
+
+
+        </div>
+
+
+        <span class="badge">
+            live
+        </span>
+
+
+    </div>
+
+
+
+    <div
+    id="bootLog"
+    class="log">
+
+
+        <div class="log-line">
+
+            <span class="log-time">
+                [23:40:01]
+            </span>
+
+            initializing anhs os...
+
+        </div>
+
+
+        <div class="log-line log-ok">
+
+            <span class="log-time">
+                [23:40:02]
+            </span>
+
+            academy network ........ online
+
+        </div>
+
+
+        <div class="log-line log-ok">
+
+            <span class="log-time">
+                [23:40:03]
+            </span>
+
+            student registry ........ connected
+
+        </div>
+
+
+        <div class="log-line log-ok">
+
+            <span class="log-time">
+                [23:40:04]
+            </span>
+
+            oaa rankings ........ synchronized
+
+        </div>
+
+
+        <div class="log-line log-warn">
+
+            <span class="log-time">
+                [23:40:05]
+            </span>
+
+            white room archive .... restricted
+
+        </div>
+
+
+        <div class="log-line log-ok">
+
+            <span class="log-time">
+                [23:40:06]
+            </span>
+
+            chairman authentication .... verified
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+<!-- status -->
+
+<section class="card fade">
+
+
+    <div class="section-title">
+
+
+        <div>
+
+            <h2>
+                ANHS STAT
+            </h2>
+
+
+            <p class="section-sub">
+                SYS INFO
+            </p>
+
+
+        </div>
+
+
+        <span class="badge">
+            STABLE
+        </span>
+
+
+    </div>
+
+
+
+    <div class="status-grid">
+
+
+        <div class="status">
+
+            <p>
+                CLASS
+            </p>
+
+            <h2>
+                D
+            </h2>
+
+        </div>
+
+
+
+        <div class="status">
+
+            <p>
+                BUILD
+            </p>
+
+            <h2>
+                v3.6
+            </h2>
+
+        </div>
+
+
+
+        <div class="status">
+
+            <p>
+                SYSTEM
+            </p>
+
+            <h2 class="txt-green">
+                STABLE
+            </h2>
+
+        </div>
+
+
+
+        <div class="status">
+
+            <p>
+                ACADEMY
+            </p>
+
+            <h2 class="txt-green">
+                ONLINE
+            </h2>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- quote -->
+
+<section class="card fade">
+
+
+    <div class="text-center">
+
+
+        <h2>
+            ANHS SYS
+        </h2>
+
+
+        <p class="mt-20">
+
+            Success is earned through strategy,
+            discipline, observation and continuous improvement.
+
+            Every event, rated game and contribution
+            strengthens your standing within the academy.
+
+        </p>
+
+
+
+        <div class="divider"></div>
+
+
+
+        <span class="txt-gold">
+
+            build 3.6 • 2026
+
+        </span>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- tbx -->
+
+<section
+id="tbx"
+class="card fade">
+
+
+    <div class="section-title">
+
+
+        <div>
+
+            <h2>
+                TOKYO BAKERY EXCHANGE
+            </h2>
+
+
+            <p class="section-sub">
+
+                live retail market • bakery • dairy • wagashi
+
+            </p>
+
+
+        </div>
+
+
+        <span class="badge">
+            market open
+        </span>
+
+
+    </div>
+
+
+
+    <div class="ticker">
+
+
+        <div
+        class="ticker-track"
+        id="ticker">
+
+
+            <!-- generated by app.js -->
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <div class="registry mt-30">
+
+
+
+        <article class="reg-card">
+
+
+            <h3 class="reg-title">
+                yogurt market
+            </h3>
+
+
+            <p class="reg-body">
+
+                🥄 chobani greek — pp;298<br>
+
+                🥣 morinaga bifidus — pp;168<br>
+
+                🍑 oikos — pp;198<br>
+
+                🇮🇸 skyr — pp;328<br>
+
+                🐄 fage — pp;458
+
+            </p>
+
+
+        </article>
+
+
+
+
+        <article class="reg-card">
+
+
+            <h3 class="reg-title">
+                dairy market
+            </h3>
+
+
+            <p class="reg-body">
+
+                🥛 whole milk — pp;248<br>
+
+                🧈 butter — pp;498<br>
+
+                🧀 cream cheese — pp;388<br>
+
+                🧀 mozzarella — pp;428
+
+            </p>
+
+
+        </article>
+
+
+
+
+        <article class="reg-card">
+
+
+            <h3 class="reg-title">
+                bakery market
+            </h3>
+
+
+            <p class="reg-body">
+
+                🍞 shokupan — pp;320<br>
+
+                🥐 croissant — pp;280<br>
+
+                🥖 baguette — pp;340<br>
+
+                🍈 melon pan — pp;220
+
+            </p>
+
+
+        </article>
+
+
+
+
+        <article class="reg-card">
+
+
+            <h3 class="reg-title">
+                wagashi market
+            </h3>
+
+
+            <p class="reg-body">
+
+                🍓 ichigo daifuku — pp;298<br>
+
+                🍵 matcha daifuku — pp;248<br>
+
+                🌸 sakura mochi — pp;288<br>
+
+                🍡 mitarashi dango — pp;220
+
+            </p>
+
+
+        </article>
+
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- footer -->
+
+<footer class="card">
+
+
+    <div class="text-center">
+
+
+        <h2>
+            anhs os
+        </h2>
+
+
+        <p class="mt-10">
+
+            advanced nurturing high school
+
+        </p>
+
+
+
+        <div class="divider"></div>
+
+
+
+        <nav class="flex center wrap gap-20">
+
+
+            <a href="#home">
+                home
+            </a>
+
+
+            <a href="#registry">
+                registry
+            </a>
+
+
+            <a href="#birthday">
+                birthdays
+            </a>
+
+
+            <a href="#command">
+                command
+            </a>
+
+
+            <a href="#oaa">
+                oaa
+            </a>
+
+
+            <a href="#rules">
+                rules
+            </a>
+
+
+            <a href="#tbx">
+                tbx
+            </a>
+
+
+        </nav>
+
+
+
+        <div class="divider"></div>
+
+
+
+        <p class="txt-gold">
+
+            build 3.6 • © 2026 ANHS PROTOCOL
+
+        </p>
+
+
+    </div>
+
+
+</footer>
+
+
+
+</main>
+
+
+</div>
+
+
+</div>
+
+
+
+</body>
+
+
+</html>
